@@ -2,7 +2,8 @@ Welcome to the Whitney Kimberly Harris McKinsey profile wiki!
 This is is dedicated to collecting programming knowledge across media and platform from my personal development. It is free for everyone.
 
 ### Work queue API
-![](https://www.dropbox.com/s/9t7z5wx179v2p6h/ddis_13in02.png?dl=0)
 The master work queue expects the ambassador to implement the following URLs:
 * GET http://localhost/api/v1/items
 * GET http://localhost/api/v1/items/<item-name>
+
+> You might wonder why we include a v1 in the API definition. Will there ever be a v2 of this interface? It may not seem logical, but it costs very little to version your API when you initially define it. Refactoring versioning onto an API without it, on the other hand, is very expensive. Consequently, it is a best practice to always add versions to your APIs even if you’re not sure they will ever change. Better safe than sorry.
