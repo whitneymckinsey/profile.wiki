@@ -6,4 +6,4 @@ The master work queue expects the ambassador to implement the following URLs:
 * GET http://localhost/api/v1/items
 * GET http://localhost/api/v1/items/<item-name>
 
-You might wonder why we include a v1 in the API definition. Will there ever be a v2 of this interface? It may not seem logical, but it costs very little to version your API when you initially define it. Refactoring versioning onto an API without it, on the other hand, is very expensive. Consequently, _it is a best practice to always add versions to your APIs_ even if you’re not sure they will ever change. Better safe than sorry.
+You might wonder why we include a v1 in the API definition. Will there ever be a v2 of this interface? It may not seem logical, but it costs very little to version your API when you initially define it. Refactoring versioning onto an API without it, on the other hand, is very expensive. Consequently, **it is a best practice to always add versions to your APIs** even if you’re not sure they will ever change. Better safe than sorry.
