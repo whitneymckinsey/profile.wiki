@@ -17,7 +17,7 @@ You might wonder why we include a v1 in the API definition. Will there ever be a
 ### CSS Notes
 Example for setting media query inside css selector 
 
-`ion-popover {
+ion-popover {
 
   .popover-content {
 
@@ -31,6 +31,6 @@ Example for setting media query inside css selector
 
   }
 
-}`
+}
 
 ***
