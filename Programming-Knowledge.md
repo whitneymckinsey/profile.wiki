@@ -21,8 +21,8 @@ Example for setting media query inside css selector
 
   `.popover-content {`
 
-    `@media only screen and (max-width: 413px) { --width: 300px; }`
-    `@media only screen and (min-width: 414px) and (max-width: 575px) { --width: 340px; }`
+    @media only screen and (max-width: 413px) { --width: 300px; }
+    @media only screen and (min-width: 414px) and (max-width: 575px) { --width: 340px; }
     @media only screen and (min-width: 576px) { --width: 500px; }
     --background: var(--ion-color-step-0);
 
